@@ -1,4 +1,4 @@
-package com.example.shopsphere
+package com.example.eshop
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,6 +11,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.background
 
 class CartActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -26,15 +29,23 @@ class CartActivity : ComponentActivity() {
 fun CartScreen() {
 
     val products = listOf(
-        "Item 1 - ₹000",
-        "Item 2 - ₹000",
-        "Item 3 - ₹000",
-        "Item 4 - ₹000"
+        "Product 1 - 0",
+        "Product 2 - 0",
+        "Product 3 - 0",
     )
 
     Column(
         modifier = Modifier
             .fillMaxSize()
+            .background(
+                Brush.verticalGradient(
+                    colors = listOf(
+                        Color(0xFFFFC703),
+                        Color(0xFFF8DC37),
+                        Color(0xFFFDEB6B)
+                    )
+                )
+            )
             .padding(
                 start = 16.dp,
                 end = 16.dp,
@@ -44,7 +55,7 @@ fun CartScreen() {
     ) {
 
         Text(
-            text = "🛒 Shopping Cart",
+            text = "Cart",
             fontSize = 28.sp
         )
 

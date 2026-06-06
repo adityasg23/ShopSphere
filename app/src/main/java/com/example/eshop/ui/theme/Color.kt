@@ -1,4 +1,4 @@
-package com.example.shopsphere.ui.theme
+package com.example.eshop.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

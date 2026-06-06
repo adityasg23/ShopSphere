@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ShopSphere"
+rootProject.name = "EShop"
 include(":app")
  

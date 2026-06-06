@@ -1,4 +1,4 @@
-package com.example.shopsphere
+package com.example.eshop
 
 import android.content.Intent
 import androidx.compose.ui.platform.LocalContext
@@ -21,13 +21,13 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         setContent {
-            ShopSphereScreen()
+            EShopScreen()
         }
     }
 }
 
 @Composable
-fun ShopSphereScreen() {
+fun EShopScreen() {
     val context = LocalContext.current
     Column(
         modifier = Modifier
@@ -35,9 +35,9 @@ fun ShopSphereScreen() {
             .background(
                 Brush.verticalGradient(
                     colors = listOf(
-                        Color(0xFF4F46E5),
-                        Color(0xFF7C3AED),
-                        Color(0xFF9333EA)
+                        Color(0xFFFFC703),
+                        Color(0xFFF8DC37),
+                        Color(0xFFFDEB6B)
                     )
                 )
             )
@@ -45,19 +45,16 @@ fun ShopSphereScreen() {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
+
         Text(
-            text = "🛒",
-            fontSize = 60.sp
-        )
-        Text(
-            text = "ShopSphere",
-            fontSize = 32.sp
+            text = "EShop",
+            fontSize = 67.sp
         )
 
         Spacer(modifier = Modifier.height(10.dp))
 
         Text(
-            text = "Everything you need, delivered instantly."
+            text = "BEST QUALITY, GUARANTEED."
         )
 
         Spacer(modifier = Modifier.height(30.dp))
@@ -71,7 +68,7 @@ fun ShopSphereScreen() {
         ) {
             Text("Login")
         }
-        Spacer(modifier = Modifier.height(10.dp))
+
 
         Button(
             onClick = {
@@ -91,7 +88,7 @@ fun ShopSphereScreen() {
                 )
             }
         ) {
-            Text("Shopping Cart")
+            Text("Cart")
         }
     }
 }

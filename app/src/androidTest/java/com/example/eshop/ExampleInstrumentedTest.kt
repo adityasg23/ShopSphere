@@ -1,4 +1,4 @@
-package com.example.shopsphere
+package com.example.eshop
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

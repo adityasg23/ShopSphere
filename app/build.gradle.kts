@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.shopsphere"
+    namespace = "com.example.eshop"
 
     compileSdk = 36
 
